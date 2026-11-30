@@ -14,6 +14,8 @@ Title links and playlists that [AnantPlay](https://github.com/AnantPlay/android)
 
 `{tmdb}` and `{imdb}` are the title's ids; `{season}` and `{episode}` the episode; anime addresses can use `{anilist}`, `{mal}`, `{kitsu}`, `{anidb}` and `{audio}` (with an `audio` map for Sub / Dub).
 
+`"stable": true` marks a site checked to play in AnantPlay's player from these addresses, with its server and language lists read (movie, episode, and season/episode picking on the page); AnantPlay lists those sites first on a title's page.
+
 `"@late": ["name", ...]` lists sites (host names without the ending) that check the browser's own `fetch` as they start; AnantPlay hooks those late so they still load.
 
 ## Contributing
