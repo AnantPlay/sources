@@ -10,7 +10,7 @@
   "episode": "/tv/{tmdb}/{season}/{episode}?play=true"
  },
  "7movies.ac": {
-  "movie": "/movie/{tmdb}",
+  "movie": "/movie/{tmdb}/watch",
   "tv": "/tv/{tmdb}",
   "episode": "/tv/{tmdb}/watch?season={season}&episode={episode}"
  },
